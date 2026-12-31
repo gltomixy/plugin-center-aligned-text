@@ -66,7 +66,7 @@ export class DisplayCenterFieldModel extends ClickableFieldModel {
 }
 
 DisplayCenterFieldModel.define({
-  label: tExpr('Center-aligned-Text'),
+  label: tExpr('Center-aligned'),
 });
 
 DisplayItemModel.bindModelToInterface('DisplayCenterFieldModel', [

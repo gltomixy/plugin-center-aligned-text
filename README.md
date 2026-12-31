@@ -1,1 +1,1 @@
-# @nocobase-example/plugin-field-simple
+# @tomix-jp/plugin-center-aligned-text

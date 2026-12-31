@@ -7,6 +7,7 @@ NocoBase のテーブルや詳細画面で、テキストフィールドを中�
 ### 方法1：プラグインマネージャーからアップロード（推奨）
 1. [Releases](https://github.com) ページから最新のビルド済みアーカイブ（`*.tar.gz` または `*.zip`）をダウンロードします。
 2. NocoBase の「プラグインマネージャー」を開き、「アップロード」からダウンロードしたファイルを選択して有効化します。
+3. Column Settingsにある Field Component で、center-aligned を選択します。
 
 ### 方法2：ソースコードから配置してビルド
 1. ソースコードを `packages/plugins/@tomix-jp/plugin-center-aligned-text` に配置します。

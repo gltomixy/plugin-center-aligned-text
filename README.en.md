@@ -1,7 +1,7 @@
 # @tomix-jp/plugin-center-aligned-text
 
 A NocoBase plugin to right-align number fields in tables and detail views.
-
+Nocobase v2.x 
 ## Installation
 
 ### Method 1: Upload via Plugin Manager (Recommended)

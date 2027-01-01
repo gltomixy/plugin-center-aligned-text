@@ -2,8 +2,9 @@
   "private": true,
   "name": "@tomix-jp/plugin-center-aligned-text",
   "displayName": "plugin-center-aligned-text",
-  "description": "This plugin center aligned text for Table List.",
-  "version": "2.2.1",
+  "description": "This plugin center-aligned-text for Table List.",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
   "main": "dist/server/index.js",
   "peerDependencies": {
     "@nocobase/client": "2.x",

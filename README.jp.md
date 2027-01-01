@@ -5,7 +5,8 @@ Nocobase v2.x に対応
 ## インストール方法
 
 ### 方法1：プラグインマネージャーからアップロード（推奨）
-1. [Releases](https://github.com) ページから最新のビルド済みアーカイブ（`*.tar.gz` または `*.zip`）をダウンロードします。
+1. [Releases]([Releases](https://github.com/gltomixy/plugin-center-aligned-text) page.)
+    ページから最新のビルド済みアーカイブ（`*.tar.gz` または `*.zip`）をダウンロードします。
 2. NocoBase の「プラグインマネージャー」を開き、「アップロード」からダウンロードしたファイルを選択して有効化します。
 3. Column Settingsにある Field Component で、center-aligned を選択します。
 
